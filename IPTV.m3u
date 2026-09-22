@@ -730,6 +730,10 @@ http://107.150.60.122/live/hnjy.m3u8
 #EXTINF:-1 tvg-id="先锋乒羽" tvg-name="先锋乒羽" group-title="地方频道" tvg-logo="https://live.fanmingming.com/tv/先锋乒羽.png",先锋乒羽
 
 #成人区
+#EXTINF:-1 tvg-id="成人" tvg-name="成人" group-title="成人",疯狂女团
+rtmp://hkn77twledmz9rg6.7kv5kqq7k77g.hebeisaixin.com/live/350940960?token=fc0048fd5c7445fb439fa8d24a6ed791&t=1790169818
+#EXTINF:-1 tvg-id="成人" tvg-name="成人" group-title="成人",倾国倾城
+rtmp://wenzwzp48hxikz9t.7kv5kqq7k77g.hebeisaixin.com/live/2001614135?token=fe912eba0197cabefdd621fb68ed3eb2&t=1790171376
 #EXTINF:-1 tvg-id="成人" tvg-name="成人" group-title="成人",玩偶姐姐
 https://t27.cdn2020.com/video/m3u8/2026/05/04/2b8c1929/index.m3u8
 #EXTINF:-1 tvg-id="成人" tvg-name="成人" group-title="成人",玩偶姐姐
